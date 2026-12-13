@@ -91,6 +91,7 @@ Every entry links to the program's official page. Terms, amounts and deadlines c
 ## Accelerators and Fellowships
 
 - [Astera Residency](https://astera.org/residency/) - Fully funded residency for building public goods in science and technology. Offer: a salary of $125,000 to $250,000 plus a negotiated project budget of $0 to $1.5M over 12 to 18 months; application cycles run about twice a year.
+- [Creditable Builder Program](https://creditable.vc/apply) - Individual builders and teams worldwide can apply with an idea or a project. Offer: a funded $200/month AI plan and potential provider credits under a proposed 7% equity partnership.
 - [Emergent Ventures](https://www.mercatus.org/emergent-ventures) - Grants and fellowships for people with scalable ideas for social change. Offer: no amount published; applicants aged 13 or over anywhere in the world, with dedicated tracks for India, Africa, the Caribbean and Ukraine.
 - [Google Summer of Code](https://summerofcode.withgoogle.com/) - Paid program pairing new open source contributors with mentoring organizations. Offer: stipends from $750 to $6,600 depending on project size and country, paid 45% at the midterm evaluation and 55% at the end.
 - [LFX Mentorship](https://lfx.linuxfoundation.org/tools/mentorship/) - Paid remote mentorships on projects hosted by the Linux Foundation. Offer: a stipend funded by the program, with the amount set per mentorship and not published on the site.
