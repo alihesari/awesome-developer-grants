@@ -101,6 +101,7 @@ Every entry links to the program's official page. Terms, amounts and deadlines c
 ## Sponsorship Platforms
 
 - [Buy Me a Coffee](https://buymeacoffee.com/) - One-off and recurring support with a simple page and no monthly cost. Offer: a 5% transaction fee, so creators keep 95%, with no subscription fee.
+- [Buy Me a Tokens](https://buymeatokens.com/) - Open-source support pages where supporters help cover the AI tokens behind a developer's work. Offer: 0% platform commission, payment provider fees apply; developers sign in with GitHub and get paid to their own Stripe or PayPal account.
 - [Drips](https://www.drips.network/) - Streams funding to GitHub repositories and the dependencies underneath them. Offer: no fee published; supports continuous streams, retroactive funding rounds and pull request rewards.
 - [GitHub Sponsors](https://github.com/sponsors) - Recurring and one-time sponsorship built into GitHub profiles. Offer: 100% of sponsorships from personal accounts reach the developer, with a fee of up to 6% on sponsorships from organization accounts; open to contributors in over 150 supported regions.
 - [Ko-fi](https://ko-fi.com/pricing) - Tips, memberships, shop items and commissions on one page. Offer: 0% fee on one-time tips on the free plan and 5% on shop items, memberships and commissions, or 0% on everything with Ko-fi Gold at $12 per month.
